@@ -8,7 +8,8 @@ import { Content } from '../server/content.ts';
 import { Repo } from '../server/repo.ts';
 import { buildApp } from '../server/app.ts';
 import { MockConversation, MockFeedback, MockPlan, MockSTT } from '../server/providers/mock.ts';
-import type { Analysis, Providers } from '../server/providers/types.ts';
+import type { Providers } from '../server/providers/types.ts';
+import type { Analysis } from '../shared/types.ts';
 import { analyseWaveform } from '../shared/audioMetrics.ts';
 import { concat, multipart, RATE, silence, tone, wav } from './helpers.ts';
 

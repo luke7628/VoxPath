@@ -96,7 +96,7 @@ export function SoundPage() {
           <Chip>Difficulty {item.difficulty}/5</Chip>
         </div>
         <p className="mt-4 text-headline-md font-semibold leading-snug tracking-tight">
-          {showStress && item.stress ? <StressText text={item.stress} /> : item.text}
+          {showStress && item.stress ? <StressText stress={item.stress} text={item.text} /> : item.text}
         </p>
         <p className="mt-3 text-body text-on-surface-variant">{item.tip}</p>
         <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -163,16 +163,23 @@ export function SoundPage() {
   );
 }
 
-/** Render words written in CAPITALS as stressed (bold, primary colour). */
-function StressText({ text }: { text: string }) {
+/**
+ * Highlight stressed words. `stress` marks them in CAPITALS; the original `text`
+ * supplies normal casing (words are aligned by position).
+ */
+function StressText({ stress, text }: { stress: string; text: string }) {
+  const marks = stress.split(/\s+/);
+  const words = text.split(/\s+/);
+  const aligned = marks.length === words.length;
   return (
     <>
-      {text.split(/(\s+)/).map((w, k) => {
+      {marks.map((w, k) => {
         const letters = w.replace(/[^A-Za-z]/g, '');
-        const stressed = letters.length > 1 && letters === letters.toUpperCase() && w !== 'I';
+        const stressed = letters.length > 1 && letters === letters.toUpperCase();
+        const shown = aligned ? words[k] : stressed ? w.toLowerCase() : w;
         return (
-          <span key={k} className={cx(stressed && 'font-bold text-primary underline decoration-2 underline-offset-4')}>
-            {stressed ? w.toLowerCase() : w}
+          <span key={k}>
+            <span className={cx(stressed && 'font-bold text-primary underline decoration-2 underline-offset-4')}>{shown}</span>{' '}
           </span>
         );
       })}

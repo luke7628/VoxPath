@@ -6,3 +6,5 @@ data/
 design/stitch/*.json
 key.env
 data-e2e/
+data-prodtest/
+*.log

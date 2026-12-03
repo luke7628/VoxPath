@@ -117,6 +117,7 @@ export function useRecorder(opts: { maxSeconds?: number } = {}) {
         try {
           const r = await processRecording(blob);
           setState('idle');
+          setElapsed(0);
           resolver.current?.(r);
         } catch (e) {
           setError('Could not process the recording: ' + (e as Error).message);
