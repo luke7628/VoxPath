@@ -2,7 +2,7 @@
 
 Files to create: `src/pages/Settings.tsx` (export `SettingsPage`) and `src/pages/Prep.tsx` (export `PrepPage`).
 
-## SettingsPage (design: design/stitch/Settings.html)
+## SettingsPage (design: docs/design/stitch/Settings.html)
 Sections as cards:
 1. Profile: `name` input; `background` textarea (helper: "Used to personalise questions and feedback."); checkbox `shareBackground` "Include my background when sending text to the AI provider".
 2. AI providers (read-only status from `api.config()`): show STT and feedback model strings, a green/amber dot for connected/demo, `reason` if demo, and the note: "When you request analysis, your recording and transcript are sent to {external}. Nothing is sent otherwise." If demo: explain to add GEMINI_API_KEY to `.env` and restart.

@@ -14,7 +14,7 @@ copy .env.example .env      # then put your Gemini key in GEMINI_API_KEY
 npm run dev                 # API on :8787, web on http://localhost:5173
 ```
 
-Or double-click **`VoxPath.cmd`**: installs if needed, builds, starts the app on http://localhost:8787 and opens the browser. Close the window to stop.
+Or double-click **`Start VoxPath.bat`** in the project folder. It checks Node.js, creates `.env` if missing, installs and rebuilds only when needed, starts the app on http://localhost:8787 and opens the browser once it is ready. If VoxPath is already running it just opens the browser. Close the window to stop.
 
 No key? The app still works (recording, measurement, plans, history, expressions, shadowing). Transcription and AI feedback show clearly labelled **demo data**, which never counts towards scores.
 
@@ -65,8 +65,10 @@ server/        Fastify API, SQLite (node:sqlite), provider adapters, content ban
   content/     bank.json — 100 questions, 12 scenarios, 40 shadowing sentences
 src/           React + Tailwind v4 web app (pages/, components/, lib/)
 tests/         Vitest: metrics, scoring, SRS, plan/streak, provider normalisation & fallback, API workflow
-design/        Stitch design exports and the agent task briefs used to build the app
-docs/          PRODUCT.md (product spec), ARCHITECTURE.md (API, schema, integration)
+scripts/       Dev utilities (live end-to-end run, test fixture generator)
+docs/          REQUIREMENTS.md (original brief), PRODUCT.md (product spec), ARCHITECTURE.md (API, schema, integration)
+  design/      Stitch design exports and the agent task briefs used to build the app
+data/          Your local database and recordings (created on first run, git-ignored)
 ```
 
 See **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** for the API reference, database schema and how to add a provider.
@@ -94,7 +96,7 @@ See **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** for the API reference, data
 
 ## 中文快速说明
 
-1. 双击 **`VoxPath.cmd`**（首次会自动安装、构建），浏览器会打开 http://localhost:8787 。或者在终端运行 `npm run dev`，打开 http://localhost:5173 。
+1. 双击根目录的 **`Start VoxPath.bat`**（首次会自动安装、构建；代码更新后会自动重新构建；已在运行时只打开浏览器），浏览器会打开 http://localhost:8787 。或者在终端运行 `npm run dev`，打开 http://localhost:5173 。
 2. `.env` 里已配置你的 Gemini key。没有 key 时会进入“演示模式”，演示数据有明显标记，不计入评分。
 3. 每天打开 **Today**，点 **Start** 按顺序完成任务；完成 5 项中的 3 项即算当天达成。
 4. 主任务：回答 → 自己回听 → 看反馈（只改一点）→ 同一道题再答一次 → 对比。

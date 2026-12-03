@@ -2,7 +2,7 @@
 
 Files to create: `src/pages/Expressions.tsx` (export `ExpressionsPage`) and `src/pages/Review.tsx` (export `ReviewPage`).
 
-## ExpressionsPage (design: design/stitch/Expressions.html)
+## ExpressionsPage (design: docs/design/stitch/Expressions.html)
 Personal expression bank built from corrections. Data: `api.expressions()` → `{ all, due }`.
 - Header (PageHeader): title "Expressions"; right side shows counts "Due today N · Learning N · Mastered N" (mastered = intervalDays >= 21, use `masteryLevel` and `MASTERED_INTERVAL` from `shared/srs.ts`) and a primary Button "Review due (N)" linking to `/expressions/review` (disabled when 0).
 - Filter tabs: All, Due, Grammar, Vocabulary, Expression, Real-world (match `category`; 'logic' shows under All only).

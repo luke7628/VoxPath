@@ -6,7 +6,7 @@ Read these files first and reuse them; do NOT modify them:
 - `shared/types.ts` (domain types), `src/lib/api.ts` (the ONLY way to call the backend; all endpoints already exist), `src/lib/useLoad.ts`
 - `src/components/ui.tsx` (Card, CardTitle, Button, Chip, ConfidenceChip, EvidenceTags, DemoBadge, Spinner, ErrorBox, PageHeader, Stat, Empty, Icon, cx, tagLabel), `src/components/AudioPlayer.tsx`, `src/components/Feedback.tsx`
 - `src/index.css` for the colour tokens. Use ONLY these Tailwind colour names: primary, primary-container, on-primary, secondary-container, on-secondary-container, surface, surface-low, surface-container, surface-high, on-surface, on-surface-variant, outline, outline-variant, error, error-container, on-error-container, warn-container, on-warn-container, good, bad. Text sizes: text-display, text-headline-lg, text-headline-md, text-headline-sm, text-title, text-body, text-body-sm, text-label, text-label-sm. Never hard-code hex colours (dark mode relies on tokens).
-- `src/pages/Today.tsx` is a reference for page style once it exists; `design/stitch/<Page>.html` and `.png` are the visual design to follow (layout and hierarchy; translate to the tokens above, do not copy the CDN Tailwind config or fake data).
+- `src/pages/Today.tsx` is a reference for page style once it exists; `docs/design/stitch/<Page>.html` and `.png` are the visual design to follow (layout and hierarchy; translate to the tokens above, do not copy the CDN Tailwind config or fake data).
 - Icons: `<Icon name="material_symbol_name" />` (Material Symbols Outlined).
 
 Rules:

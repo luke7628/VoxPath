@@ -1,7 +1,7 @@
 # Task: Progress page
 
 File to create: `src/pages/Progress.tsx` (export `ProgressPage`).
-Design: design/stitch/Progress.html. Data: `api.progress()` → `{ stats, heatmap, beforeAfter, weaknesses }` and `api.history()` → `{ exercises, conversations }`.
+Design: docs/design/stitch/Progress.html. Data: `api.progress()` → `{ stats, heatmap, beforeAfter, weaknesses }` and `api.history()` → `{ exercises, conversations }`.
 
 Sections:
 1. Summary line: overall communication score `stats.overall` (or "Not enough assessed practice yet" when null), current level `stats.level` (1–5), total minutes, streak.
