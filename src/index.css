@@ -1,0 +1,135 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Design tokens from the Stitch "VoxPath" design system (light), plus a matching dark set. */
+:root {
+  --c-primary: #005c55;
+  --c-primary-container: #0f766e;
+  --c-on-primary: #ffffff;
+  --c-secondary-container: #c5e6e1;
+  --c-on-secondary-container: #2e4c48;
+  --c-background: #f8f9ff;
+  --c-surface: #ffffff;
+  --c-surface-low: #eff4ff;
+  --c-surface-container: #e5eeff;
+  --c-surface-high: #dce9ff;
+  --c-on-surface: #0b1c30;
+  --c-on-surface-variant: #3e4947;
+  --c-outline: #6e7977;
+  --c-outline-variant: #d5dde0;
+  --c-error: #ba1a1a;
+  --c-error-container: #ffdad6;
+  --c-on-error-container: #93000a;
+  --c-warn-container: #fbe3dc;
+  --c-on-warn-container: #7f4025;
+  --c-good: #0f766e;
+  --c-bad: #b3261e;
+}
+.dark {
+  --c-primary: #80d5cb;
+  --c-primary-container: #14857c;
+  --c-on-primary: #ffffff;
+  --c-secondary-container: #23403c;
+  --c-on-secondary-container: #c8e9e4;
+  --c-background: #0b1420;
+  --c-surface: #0f1a28;
+  --c-surface-low: #152234;
+  --c-surface-container: #1a2a3f;
+  --c-surface-high: #213349;
+  --c-on-surface: #e3ecf8;
+  --c-on-surface-variant: #a9b6c3;
+  --c-outline: #8a979f;
+  --c-outline-variant: #2a3a4f;
+  --c-error: #ffb4ab;
+  --c-error-container: #5c1a17;
+  --c-on-error-container: #ffdad6;
+  --c-warn-container: #4a2a1d;
+  --c-on-warn-container: #ffdbce;
+  --c-good: #80d5cb;
+  --c-bad: #ff8a80;
+}
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, 'Segoe UI', sans-serif;
+  --color-primary: var(--c-primary);
+  --color-primary-container: var(--c-primary-container);
+  --color-on-primary: var(--c-on-primary);
+  --color-secondary-container: var(--c-secondary-container);
+  --color-on-secondary-container: var(--c-on-secondary-container);
+  --color-background: var(--c-background);
+  --color-surface: var(--c-surface);
+  --color-surface-low: var(--c-surface-low);
+  --color-surface-container: var(--c-surface-container);
+  --color-surface-high: var(--c-surface-high);
+  --color-on-surface: var(--c-on-surface);
+  --color-on-surface-variant: var(--c-on-surface-variant);
+  --color-outline: var(--c-outline);
+  --color-outline-variant: var(--c-outline-variant);
+  --color-error: var(--c-error);
+  --color-error-container: var(--c-error-container);
+  --color-on-error-container: var(--c-on-error-container);
+  --color-warn-container: var(--c-warn-container);
+  --color-on-warn-container: var(--c-on-warn-container);
+  --color-good: var(--c-good);
+  --color-bad: var(--c-bad);
+
+  --text-display: 36px;
+  --text-display--line-height: 44px;
+  --text-headline-lg: 28px;
+  --text-headline-lg--line-height: 36px;
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-sm: 18px;
+  --text-headline-sm--line-height: 26px;
+  --text-title: 15px;
+  --text-title--line-height: 22px;
+  --text-body: 14px;
+  --text-body--line-height: 22px;
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 20px;
+  --text-label: 12px;
+  --text-label--line-height: 16px;
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+}
+
+html,
+body {
+  background: var(--c-surface);
+  color: var(--c-on-surface);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  direction: ltr;
+  font-variation-settings: 'FILL' 0, 'wght' 400;
+  user-select: none;
+}
+.icon-fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400;
+}
+
+@keyframes vp-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgb(186 26 26 / 0.35); }
+  50% { box-shadow: 0 0 0 14px rgb(186 26 26 / 0); }
+}
+.recording-pulse {
+  animation: vp-pulse 1.6s ease-in-out infinite;
+}
+
+/* Visible focus for keyboard users. */
+:focus-visible {
+  outline: 2px solid var(--c-primary-container);
+  outline-offset: 2px;
+}

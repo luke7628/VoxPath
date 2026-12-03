@@ -1,0 +1,1604 @@
+{
+  "questions": [
+    {
+      "id": "q-001",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "daily routine",
+      "difficulty": 1,
+      "prompt": "What does a typical weekday morning look like for you before work starts?",
+      "skills": ["tense", "transitions", "pacing"],
+      "targetSeconds": 45
+    },
+    {
+      "id": "q-002",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "food and local life",
+      "difficulty": 1,
+      "prompt": "What is your go-to place to eat around Burwood, and what do you usually order there?",
+      "skills": ["articles", "giving-examples"],
+      "targetSeconds": 45
+    },
+    {
+      "id": "q-003",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "commuting",
+      "difficulty": 1,
+      "prompt": "How do you usually travel into work or to UNSW, and how do you spend that time?",
+      "skills": ["prepositions", "tense"],
+      "targetSeconds": 50
+    },
+    {
+      "id": "q-004",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "weekends",
+      "difficulty": 1,
+      "prompt": "What did you get up to last weekend to recharge after a busy week?",
+      "skills": ["tense", "storytelling"],
+      "targetSeconds": 50
+    },
+    {
+      "id": "q-005",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "work and study",
+      "difficulty": 2,
+      "prompt": "How do you unwind after finishing both a full workday and evening university study?",
+      "skills": ["transitions", "pacing"],
+      "targetSeconds": 55
+    },
+    {
+      "id": "q-006",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "sydney life",
+      "difficulty": 1,
+      "prompt": "Which suburb or park in Sydney do you enjoy visiting most, and what do you like about it?",
+      "skills": ["articles", "giving-examples"],
+      "targetSeconds": 50
+    },
+    {
+      "id": "q-007",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "technology habits",
+      "difficulty": 1,
+      "prompt": "Which app or tool on your phone or laptop could you not live without during the week?",
+      "skills": ["modal-verbs", "giving-examples"],
+      "targetSeconds": 45
+    },
+    {
+      "id": "q-008",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "community",
+      "difficulty": 2,
+      "prompt": "What first motivated you to volunteer for the Burwood Multicultural Advisory Committee?",
+      "skills": ["tense", "storytelling"],
+      "targetSeconds": 60
+    },
+    {
+      "id": "q-009",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "university",
+      "difficulty": 2,
+      "prompt": "What has been your favourite subject in the Master of Analytics at UNSW so far, and why?",
+      "skills": ["comparatives", "giving-examples"],
+      "targetSeconds": 55
+    },
+    {
+      "id": "q-010",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "personal goals",
+      "difficulty": 2,
+      "prompt": "What is one small skill or habit you have been working on improving this year?",
+      "skills": ["tense", "conclusions"],
+      "targetSeconds": 50
+    },
+    {
+      "id": "q-011",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "weather and seasons",
+      "difficulty": 1,
+      "prompt": "What is your favourite time of year in Sydney, and what do you usually do when the weather is good?",
+      "skills": ["prepositions", "conditionals"],
+      "targetSeconds": 45
+    },
+    {
+      "id": "q-012",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "workplace",
+      "difficulty": 2,
+      "prompt": "What part of working in enterprise IT support gives you the most satisfaction on a good day?",
+      "skills": ["articles", "giving-examples"],
+      "targetSeconds": 55
+    },
+    {
+      "id": "q-013",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "justice of the peace",
+      "difficulty": 2,
+      "prompt": "What made you decide to become a NSW Justice of the Peace?",
+      "skills": ["tense", "conclusions"],
+      "targetSeconds": 55
+    },
+    {
+      "id": "q-014",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "family and culture",
+      "difficulty": 1,
+      "prompt": "How do you and your family or friends usually celebrate Lunar New Year here in Sydney?",
+      "skills": ["prepositions", "storytelling"],
+      "targetSeconds": 55
+    },
+    {
+      "id": "q-015",
+      "kind": "answer",
+      "variant": "warmup",
+      "topic": "hobbies",
+      "difficulty": 2,
+      "prompt": "If you suddenly had an extra free Saturday with nothing planned, how would you spend it?",
+      "skills": ["conditionals", "pacing"],
+      "targetSeconds": 55
+    },
+    {
+      "id": "q-016",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "workplace",
+      "difficulty": 1,
+      "prompt": "A new starter joins your IT team today and asks what makes a good day in support. What do you tell them?",
+      "skills": ["quick-response", "giving-examples"],
+      "targetSeconds": 60
+    },
+    {
+      "id": "q-017",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "everyday life",
+      "difficulty": 1,
+      "prompt": "You spot an overseas visitor looking lost at Central Station. How would you give them quick directions and reassure them?",
+      "skills": ["prepositions", "quick-response"],
+      "targetSeconds": 60
+    },
+    {
+      "id": "q-018",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "technology",
+      "difficulty": 1,
+      "prompt": "An elderly neighbour asks why their home Wi-Fi drops out every evening. How do you explain possible causes in plain English?",
+      "skills": ["explaining-technical", "articles"],
+      "targetSeconds": 70
+    },
+    {
+      "id": "q-019",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "food and culture",
+      "difficulty": 1,
+      "prompt": "A colleague from Melbourne visits Burwood for the first time and asks you to recommend a spot for dinner. Pitch your pick.",
+      "skills": ["giving-examples", "pacing"],
+      "targetSeconds": 60
+    },
+    {
+      "id": "q-020",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "university",
+      "difficulty": 1,
+      "prompt": "Someone asks why you chose to study analytics on top of working full time in IT. Give a 60-second answer.",
+      "skills": ["transitions", "conclusions"],
+      "targetSeconds": 60
+    },
+    {
+      "id": "q-021",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "community",
+      "difficulty": 1,
+      "prompt": "You have 60 seconds at a local street fair to tell residents what the Multicultural Advisory Committee does. Go ahead.",
+      "skills": ["summarising", "pacing"],
+      "targetSeconds": 60
+    },
+    {
+      "id": "q-022",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "sydney life",
+      "difficulty": 1,
+      "prompt": "What is one thing about living in Sydney that still surprises you or makes you smile?",
+      "skills": ["storytelling", "articles"],
+      "targetSeconds": 65
+    },
+    {
+      "id": "q-023",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "justice of the peace",
+      "difficulty": 2,
+      "prompt": "A friend asks what a Justice of the Peace actually does in NSW. Explain your role clearly in under a minute.",
+      "skills": ["summarising", "modal-verbs"],
+      "targetSeconds": 65
+    },
+    {
+      "id": "q-024",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "wireless engineering",
+      "difficulty": 2,
+      "prompt": "How would you explain the difference between 2.4 GHz and 5 GHz Wi-Fi to an office manager with zero IT background?",
+      "skills": ["explaining-technical", "comparatives"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-025",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "work-life balance",
+      "difficulty": 2,
+      "prompt": "When work tickets, assignments, and community meetings all pile up in the same week, how do you decide what gets done first?",
+      "skills": ["transitions", "pacing"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-026",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "analytics",
+      "difficulty": 2,
+      "prompt": "Describe a chart or dashboard you built or saw recently that genuinely changed how someone made a decision.",
+      "skills": ["storytelling", "explaining-technical"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-027",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "communication",
+      "difficulty": 2,
+      "prompt": "Think of a time a misunderstanding happened because of tone or wording. What happened and what did you learn?",
+      "skills": ["tense", "storytelling", "conclusions"],
+      "targetSeconds": 80
+    },
+    {
+      "id": "q-028",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "networking",
+      "difficulty": 2,
+      "prompt": "You meet a stranger in the lift at a conference who asks, 'So what do you do?' Give a memorable answer.",
+      "skills": ["quick-response", "summarising"],
+      "targetSeconds": 60
+    },
+    {
+      "id": "q-029",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "public transport",
+      "difficulty": 2,
+      "prompt": "If you could fix one small everyday annoyance in Sydney's inner west, what would it be and how would you approach it?",
+      "skills": ["conditionals", "giving-examples"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-030",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "enterprise it",
+      "difficulty": 3,
+      "prompt": "Two floors of an office lose Wi-Fi ten minutes before an all-hands town hall. Walk me through your first three minutes.",
+      "skills": ["explaining-technical", "transitions", "quick-response"],
+      "targetSeconds": 80
+    },
+    {
+      "id": "q-031",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "justice of the peace",
+      "difficulty": 3,
+      "prompt": "Someone arrives at your JP desk with a document written in Mandarin and asks you to sign it as a witness. How do you handle that?",
+      "skills": ["modal-verbs", "hedging", "explaining-technical"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-032",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "analytics",
+      "difficulty": 3,
+      "prompt": "A manager asks you to 'just run an AI model' on messy spreadsheet data by tomorrow. How do you push back constructively?",
+      "skills": ["disagreeing", "hedging", "explaining-technical"],
+      "targetSeconds": 80
+    },
+    {
+      "id": "q-033",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "community",
+      "difficulty": 3,
+      "prompt": "Suppose Burwood Council gives your committee a surprise $5,000 micro-grant to spend within three months. What do you pitch?",
+      "skills": ["conditionals", "conclusions", "giving-examples"],
+      "targetSeconds": 85
+    },
+    {
+      "id": "q-034",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "workplace",
+      "difficulty": 3,
+      "prompt": "You notice a recurring fault in the network that nobody has logged properly because everyone uses a quick workaround. What do you do?",
+      "skills": ["modal-verbs", "transitions"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-035",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "university",
+      "difficulty": 3,
+      "prompt": "You are asked to explain what 'overfitting' means to a group of community volunteers using a real-world analogy. Try it now.",
+      "skills": ["explaining-technical", "giving-examples"],
+      "targetSeconds": 80
+    },
+    {
+      "id": "q-036",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "cross-cultural communication",
+      "difficulty": 3,
+      "prompt": "What is one Australian workplace phrase or unwritten rule that took you a while to get used to?",
+      "skills": ["storytelling", "comparatives"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-037",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "crisis management",
+      "difficulty": 4,
+      "prompt": "You accidentally approved a configuration change that dropped VPN access for remote staff for twenty minutes. How do you brief your manager?",
+      "skills": ["tense", "summarising", "conclusions"],
+      "targetSeconds": 85
+    },
+    {
+      "id": "q-038",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "multiculturalism",
+      "difficulty": 4,
+      "prompt": "Two community groups disagree sharply over how a shared council space should be booked on weekends. How would you facilitate the conversation?",
+      "skills": ["hedging", "asking-questions", "transitions"],
+      "targetSeconds": 90
+    },
+    {
+      "id": "q-039",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "data ethics",
+      "difficulty": 4,
+      "prompt": "A local business offers to share customer Wi-Fi location logs with your committee to measure foot traffic. What questions do you ask first?",
+      "skills": ["asking-questions", "hedging", "modal-verbs"],
+      "targetSeconds": 85
+    },
+    {
+      "id": "q-040",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "career",
+      "difficulty": 4,
+      "prompt": "How does your background in wireless engineering actually help you as an analytics student, even though the fields sound different?",
+      "skills": ["comparatives", "transitions", "giving-examples"],
+      "targetSeconds": 85
+    },
+    {
+      "id": "q-041",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "public speaking",
+      "difficulty": 4,
+      "prompt": "The keynote speaker at a community forum cancels ten minutes before start time and the MC asks you to fill five minutes on digital safety. Give your opening minute.",
+      "skills": ["pacing", "quick-response", "transitions"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-042",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "workplace",
+      "difficulty": 4,
+      "prompt": "During a project review, a senior stakeholder takes credit for troubleshooting work your team actually led. How do you respond in the room?",
+      "skills": ["hedging", "disagreeing", "tense"],
+      "targetSeconds": 85
+    },
+    {
+      "id": "q-043",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "justice of the peace",
+      "difficulty": 4,
+      "prompt": "An anxious resident tells you they will lose a job offer if you don't backdate a certified copy by one day. How do you refuse firmly yet kindly?",
+      "skills": ["modal-verbs", "disagreeing", "hedging"],
+      "targetSeconds": 80
+    },
+    {
+      "id": "q-044",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "leadership",
+      "difficulty": 5,
+      "prompt": "Imagine you have 90 seconds to convince a sceptical executive team that upgrading ageing wireless access points will save money, not just cost money.",
+      "skills": ["comparatives", "conclusions", "explaining-technical"],
+      "targetSeconds": 90
+    },
+    {
+      "id": "q-045",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "local government",
+      "difficulty": 5,
+      "prompt": "At a noisy public consultation, a resident accuses the council of ignoring long-term locals in favour of new developments. Give a balanced committee response.",
+      "skills": ["hedging", "disagreeing", "asking-questions"],
+      "targetSeconds": 90
+    },
+    {
+      "id": "q-046",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "analytics",
+      "difficulty": 5,
+      "prompt": "Your predictive model shows high accuracy in testing, but once deployed it systematically underperforms for non-English-speaking suburbs. What went wrong and what do you recommend?",
+      "skills": ["explaining-technical", "conditionals", "conclusions"],
+      "targetSeconds": 90
+    },
+    {
+      "id": "q-047",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "ethics",
+      "difficulty": 5,
+      "prompt": "If your employer asked you to build an employee productivity dashboard tracking badge swipes and Wi-Fi logins, where would you draw the ethical line?",
+      "skills": ["conditionals", "hedging", "disagreeing"],
+      "targetSeconds": 90
+    },
+    {
+      "id": "q-048",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "communication",
+      "difficulty": 5,
+      "prompt": "Argue the exact opposite of your own view: make the strongest possible case for why every workplace should return to five days in the office.",
+      "skills": ["transitions", "giving-examples", "conclusions"],
+      "targetSeconds": 90
+    },
+    {
+      "id": "q-049",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "community",
+      "difficulty": 5,
+      "prompt": "A local media reporter calls asking for a quick quote on why digital scams hit migrant seniors hardest. Deliver a clear, quotable 75-second answer.",
+      "skills": ["summarising", "pacing", "conclusions"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-050",
+      "kind": "answer",
+      "variant": "spontaneous",
+      "topic": "future thinking",
+      "difficulty": 5,
+      "prompt": "It is 2035 and half of routine IT support tickets are resolved autonomously. What will a wireless and analytics specialist actually spend their day doing?",
+      "skills": ["conditionals", "comparatives", "conclusions"],
+      "targetSeconds": 90
+    },
+    {
+      "id": "q-051",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "local government",
+      "difficulty": 3,
+      "prompt": "Should local councils invest more in digital inclusion?",
+      "skills": ["modal-verbs", "giving-examples", "conclusions"],
+      "targetSeconds": 105
+    },
+    {
+      "id": "q-052",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "multiculturalism",
+      "difficulty": 3,
+      "prompt": "What are the challenges facing multicultural communities?",
+      "skills": ["transitions", "giving-examples", "hedging"],
+      "targetSeconds": 105
+    },
+    {
+      "id": "q-053",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "community development",
+      "difficulty": 3,
+      "prompt": "What makes someone a good community representative?",
+      "skills": ["giving-examples", "conclusions", "articles"],
+      "targetSeconds": 100
+    },
+    {
+      "id": "q-054",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "artificial intelligence",
+      "difficulty": 3,
+      "prompt": "How is AI changing the workplace?",
+      "skills": ["tense", "comparatives", "giving-examples"],
+      "targetSeconds": 105
+    },
+    {
+      "id": "q-055",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "leadership",
+      "difficulty": 3,
+      "prompt": "What makes a good leader?",
+      "skills": ["giving-examples", "conclusions", "transitions"],
+      "targetSeconds": 100
+    },
+    {
+      "id": "q-056",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "technology",
+      "difficulty": 2,
+      "prompt": "Should public libraries and council hubs offer free high-speed Wi-Fi and device-lending schemes? Give your position with two clear reasons.",
+      "skills": ["modal-verbs", "giving-examples", "conclusions"],
+      "targetSeconds": 90
+    },
+    {
+      "id": "q-057",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "technology",
+      "difficulty": 4,
+      "prompt": "Are organisations moving too fast to cloud-only IT infrastructure without planning for local network outages? Take a stance and justify it.",
+      "skills": ["explaining-technical", "hedging", "conclusions"],
+      "targetSeconds": 110
+    },
+    {
+      "id": "q-058",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "technology",
+      "difficulty": 5,
+      "prompt": "Should Australia ban targeted advertising based on location and Wi-Fi tracking data, or is light-touch regulation enough? Explain your view.",
+      "skills": ["conditionals", "comparatives", "conclusions"],
+      "targetSeconds": 120
+    },
+    {
+      "id": "q-059",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "artificial intelligence",
+      "difficulty": 4,
+      "prompt": "Should government agencies be allowed to use automated AI tools to assess welfare or visa applications? State your position and reasons.",
+      "skills": ["modal-verbs", "hedging", "giving-examples"],
+      "targetSeconds": 115
+    },
+    {
+      "id": "q-060",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "artificial intelligence",
+      "difficulty": 5,
+      "prompt": "Do you think generative AI will widen or narrow the gap between junior and senior technical staff over the next five years? Explain why.",
+      "skills": ["comparatives", "hedging", "conclusions"],
+      "targetSeconds": 120
+    },
+    {
+      "id": "q-061",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "public policy",
+      "difficulty": 3,
+      "prompt": "Should essential government forms and services always keep a paper and in-person option alongside digital portals? Why or why not?",
+      "skills": ["modal-verbs", "giving-examples", "conclusions"],
+      "targetSeconds": 100
+    },
+    {
+      "id": "q-062",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "public policy",
+      "difficulty": 4,
+      "prompt": "Is Australia's current approach to cybersecurity regulation focused enough on small businesses and community groups? Give your position and reasons.",
+      "skills": ["hedging", "transitions", "conclusions"],
+      "targetSeconds": 110
+    },
+    {
+      "id": "q-063",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "public policy",
+      "difficulty": 5,
+      "prompt": "When designing public policy, how should governments balance rapid infrastructure delivery against lengthy community consultation? Argue your view.",
+      "skills": ["comparatives", "hedging", "conclusions"],
+      "targetSeconds": 120
+    },
+    {
+      "id": "q-064",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "multiculturalism",
+      "difficulty": 2,
+      "prompt": "Do multicultural festivals genuinely build lasting social cohesion, or do councils need deeper year-round programmes? Explain your view.",
+      "skills": ["comparatives", "giving-examples"],
+      "targetSeconds": 95
+    },
+    {
+      "id": "q-065",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "multiculturalism",
+      "difficulty": 4,
+      "prompt": "Should local councils translate all major notices into key community languages, or focus on plain English and digital translation? Give your reasons.",
+      "skills": ["comparatives", "hedging", "conclusions"],
+      "targetSeconds": 110
+    },
+    {
+      "id": "q-066",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "community development",
+      "difficulty": 2,
+      "prompt": "What matters more for revitalising a suburban town centre: upgrading physical parks and footpaths, or supporting small local events? Give reasons.",
+      "skills": ["comparatives", "giving-examples"],
+      "targetSeconds": 95
+    },
+    {
+      "id": "q-067",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "community development",
+      "difficulty": 4,
+      "prompt": "How can advisory committees attract younger residents and working professionals instead of relying on the same small pool of volunteers? State your plan.",
+      "skills": ["modal-verbs", "transitions", "giving-examples"],
+      "targetSeconds": 110
+    },
+    {
+      "id": "q-068",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "economics",
+      "difficulty": 3,
+      "prompt": "Does high-density apartment development near train stations like Burwood help or hurt local small businesses overall? Explain your position.",
+      "skills": ["comparatives", "hedging", "conclusions"],
+      "targetSeconds": 105
+    },
+    {
+      "id": "q-069",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "economics",
+      "difficulty": 4,
+      "prompt": "With the cost of living rising in Sydney, should state governments prioritise public transport subsidies or housing supply incentives? Explain why.",
+      "skills": ["comparatives", "transitions", "conclusions"],
+      "targetSeconds": 115
+    },
+    {
+      "id": "q-070",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "economics",
+      "difficulty": 5,
+      "prompt": "Is Australia investing enough in domestic digital infrastructure and data talent to remain competitive over the next decade? Defend your stance.",
+      "skills": ["hedging", "giving-examples", "conclusions"],
+      "targetSeconds": 120
+    },
+    {
+      "id": "q-071",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "leadership",
+      "difficulty": 2,
+      "prompt": "In a technical team, is it better for a manager to be the strongest technical expert or the strongest communicator? Explain your view with reasons.",
+      "skills": ["comparatives", "giving-examples"],
+      "targetSeconds": 95
+    },
+    {
+      "id": "q-072",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "leadership",
+      "difficulty": 5,
+      "prompt": "Should a leader push ahead with an unpopular decision when data supports it, or pause until the team buys in? Give your position and reasoning.",
+      "skills": ["conditionals", "hedging", "conclusions"],
+      "targetSeconds": 120
+    },
+    {
+      "id": "q-073",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "local government",
+      "difficulty": 2,
+      "prompt": "Should local councils be responsible only for rates, roads, and rubbish, or should they actively fund social and cultural programmes? Why?",
+      "skills": ["modal-verbs", "giving-examples"],
+      "targetSeconds": 95
+    },
+    {
+      "id": "q-074",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "local government",
+      "difficulty": 4,
+      "prompt": "Would live-streamed council meetings with real-time translated captions meaningfully increase resident participation? Give your stance and reasons.",
+      "skills": ["conditionals", "hedging", "conclusions"],
+      "targetSeconds": 105
+    },
+    {
+      "id": "q-075",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "education",
+      "difficulty": 2,
+      "prompt": "Should Australian universities make data literacy and basic statistics compulsory across all undergraduate degrees? Give your position and reasons.",
+      "skills": ["modal-verbs", "giving-examples"],
+      "targetSeconds": 95
+    },
+    {
+      "id": "q-076",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "education",
+      "difficulty": 3,
+      "prompt": "Is postgraduate coursework still worth the time and fees when so many technical certifications are available online? Explain your view.",
+      "skills": ["comparatives", "giving-examples", "conclusions"],
+      "targetSeconds": 105
+    },
+    {
+      "id": "q-077",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "education",
+      "difficulty": 4,
+      "prompt": "Should universities redesign group assignments so individual contributions are assessed more transparently, or is navigating team friction part of the learning? Why?",
+      "skills": ["comparatives", "hedging", "conclusions"],
+      "targetSeconds": 110
+    },
+    {
+      "id": "q-078",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "social issues",
+      "difficulty": 2,
+      "prompt": "Is loneliness becoming a bigger problem in high-density Australian suburbs, and what can local communities realistically do about it?",
+      "skills": ["giving-examples", "modal-verbs"],
+      "targetSeconds": 95
+    },
+    {
+      "id": "q-079",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "social issues",
+      "difficulty": 4,
+      "prompt": "Who bears greater responsibility for protecting older Australians from online banking scams: banks, telecoms, or government? Argue your position.",
+      "skills": ["comparatives", "transitions", "conclusions"],
+      "targetSeconds": 110
+    },
+    {
+      "id": "q-080",
+      "kind": "answer",
+      "variant": "opinion",
+      "topic": "social issues",
+      "difficulty": 5,
+      "prompt": "Can remote and hybrid work actually weaken workplace inclusion for migrants and early-career staff over time? Take a clear stance and defend it.",
+      "skills": ["hedging", "giving-examples", "conclusions"],
+      "targetSeconds": 120
+    },
+    {
+      "id": "q-081",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "workplace",
+      "difficulty": 1,
+      "prompt": "Hey, quick one—before we wrap up stand-up, did that Wi-Fi drop on Level 4 turn out to be an access point fault or a switch port issue?",
+      "context": "Your IT team lead during a Monday morning stand-up",
+      "skills": ["quick-response", "explaining-technical", "tense"],
+      "targetSeconds": 45
+    },
+    {
+      "id": "q-082",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "networking",
+      "difficulty": 1,
+      "prompt": "Hi there, I don't think we've met yet—I'm Claire from the council's community events team. How are you involved with Burwood?",
+      "context": "A Burwood Council staff member over morning tea at a workshop",
+      "skills": ["quick-response", "summarising"],
+      "targetSeconds": 50
+    },
+    {
+      "id": "q-083",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "justice of the peace",
+      "difficulty": 1,
+      "prompt": "Excuse me, I just need these three photocopies of my passport and driver licence certified for a new job. Do I need to sign anything myself?",
+      "context": "A resident stepping up to your JP desk at Burwood Library",
+      "skills": ["quick-response", "modal-verbs"],
+      "targetSeconds": 45
+    },
+    {
+      "id": "q-084",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "university",
+      "difficulty": 1,
+      "prompt": "Hey, sorry I missed yesterday's tutorial at UNSW. Did the lecturer say whether Assignment 2 is individual or in pairs?",
+      "context": "A Master of Analytics classmate messaging you outside the lecture theatre",
+      "skills": ["quick-response", "tense"],
+      "targetSeconds": 45
+    },
+    {
+      "id": "q-085",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "it support",
+      "difficulty": 2,
+      "prompt": "Look, my laptop keeps disconnecting whenever I walk from my desk to the boardroom, and it only started after Tuesday's update. Can you fix it before my two o'clock call?",
+      "context": "An impatient finance director stopping you in the office corridor",
+      "skills": ["quick-response", "explaining-technical", "hedging"],
+      "targetSeconds": 55
+    },
+    {
+      "id": "q-086",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "community",
+      "difficulty": 2,
+      "prompt": "Thanks for sending through the agenda items. Before the committee votes, could you briefly explain why you want to run the digital literacy sessions on weekday mornings?",
+      "context": "The chair of the Burwood Multicultural Advisory Committee before a meeting",
+      "skills": ["transitions", "giving-examples"],
+      "targetSeconds": 60
+    },
+    {
+      "id": "q-087",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "justice of the peace",
+      "difficulty": 2,
+      "prompt": "Hi, my elderly mum is outside in the car because her knees are sore—can I just bring her statutory declaration in for you to witness while she waits there?",
+      "context": "A local resident at the JP service counter",
+      "skills": ["modal-verbs", "disagreeing", "hedging"],
+      "targetSeconds": 55
+    },
+    {
+      "id": "q-088",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "university",
+      "difficulty": 2,
+      "prompt": "Our dataset has nearly thirty per cent missing values in the income column. Should we just drop those rows so we can finish the report tonight?",
+      "context": "Your UNSW group project teammate during a Zoom call",
+      "skills": ["disagreeing", "explaining-technical", "hedging"],
+      "targetSeconds": 60
+    },
+    {
+      "id": "q-089",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "enterprise it",
+      "difficulty": 3,
+      "prompt": "I hear you're recommending a full heat-map survey before we buy new access points, but why can't we just swap the old units one for one and save two weeks?",
+      "context": "Your IT operations manager during a budget planning meeting",
+      "skills": ["explaining-technical", "disagreeing", "comparatives"],
+      "targetSeconds": 65
+    },
+    {
+      "id": "q-090",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "local government",
+      "difficulty": 3,
+      "prompt": "I like your idea for multilingual cyber-safety flyers, honestly, though I'm worried seniors won't pick up printed brochures anymore. How would we actually reach them?",
+      "context": "A local councillor chatting with you after a committee briefing",
+      "skills": ["hedging", "giving-examples", "asking-questions"],
+      "targetSeconds": 65
+    },
+    {
+      "id": "q-091",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "workplace",
+      "difficulty": 3,
+      "prompt": "You've got two P1 tickets open from the warehouse and an executive boardroom issue on Level 12. Which one are you jumping on first, and what should I tell the others?",
+      "context": "The service desk coordinator calling you during a busy morning",
+      "skills": ["transitions", "pacing", "conclusions"],
+      "targetSeconds": 60
+    },
+    {
+      "id": "q-092",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "justice of the peace",
+      "difficulty": 3,
+      "prompt": "My solicitor told me to get this enduring power of attorney witnessed by a JP today, and I've already signed the last page at home. Can you stamp it now?",
+      "context": "A member of the public at your JP desk",
+      "skills": ["modal-verbs", "disagreeing", "explaining-technical"],
+      "targetSeconds": 65
+    },
+    {
+      "id": "q-093",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "analytics",
+      "difficulty": 4,
+      "prompt": "Your slides show a p-value of 0.03, which sounds impressive, I suppose, but can you tell the board in plain English whether this effect is actually big enough to act on?",
+      "context": "A senior non-technical stakeholder in a capstone presentation",
+      "skills": ["explaining-technical", "hedging", "conclusions"],
+      "targetSeconds": 70
+    },
+    {
+      "id": "q-094",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "workplace",
+      "difficulty": 4,
+      "prompt": "With respect, we rolled out that firewall rule change last Friday on your recommendation, and now three branch offices are complaining about slow Teams calls. What's your response?",
+      "context": "A peer systems engineer challenging you in a post-incident review",
+      "skills": ["disagreeing", "hedging", "asking-questions"],
+      "targetSeconds": 70
+    },
+    {
+      "id": "q-095",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "community",
+      "difficulty": 4,
+      "prompt": "People keep saying multicultural communities need more translated portals, yet half the budget goes unused because nobody knows they exist. Why would your outreach plan be any different?",
+      "context": "A sceptical community elder at a public consultation",
+      "skills": ["hedging", "giving-examples", "conclusions"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-096",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "university",
+      "difficulty": 4,
+      "prompt": "I know we agreed I'd finish the feature engineering by Wednesday, but work got crazy and I haven't started yet. Can you cover my part and I'll do the slides next week?",
+      "context": "A teammate in your UNSW group assignment three days before submission",
+      "skills": ["disagreeing", "conditionals", "asking-questions"],
+      "targetSeconds": 70
+    },
+    {
+      "id": "q-097",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "enterprise it",
+      "difficulty": 5,
+      "prompt": "We spent forty grand on new Wi-Fi hardware six months ago, and staff are still complaining about dropouts in the atrium. Why shouldn't I escalate this directly to the vendor and freeze your next upgrade?",
+      "context": "The Chief Operating Officer in a quarterly IT steering meeting",
+      "skills": ["hedging", "explaining-technical", "conclusions"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-098",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "local government",
+      "difficulty": 5,
+      "prompt": "Look, ratepayer money is tight this year, and digital literacy workshops sound like something state libraries or TAFE should fund, not Burwood Council. Why should we spend local funds on this?",
+      "context": "A fiscally conservative councillor during a committee debate",
+      "skills": ["disagreeing", "giving-examples", "conclusions"],
+      "targetSeconds": 75
+    },
+    {
+      "id": "q-099",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "justice of the peace",
+      "difficulty": 5,
+      "prompt": "Look, I've waited forty minutes in line and I don't care what your guidelines say—just tell me which box to tick on this statutory declaration so I don't get fined!",
+      "context": "A stressed and frustrated resident at the JP desk",
+      "skills": ["modal-verbs", "disagreeing", "pacing"],
+      "targetSeconds": 65
+    },
+    {
+      "id": "q-100",
+      "kind": "answer",
+      "variant": "listening",
+      "topic": "analytics",
+      "difficulty": 5,
+      "prompt": "If your churn model predicts which customers are about to leave, why did our retention team spend half their budget calling people who renewed anyway? Did the model fail?",
+      "context": "A sceptical commercial manager reviewing pilot results",
+      "skills": ["explaining-technical", "hedging", "conclusions"],
+      "targetSeconds": 75
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "s-01",
+      "kind": "conversation",
+      "title": "Networking with a local councillor",
+      "setting": "Evening community reception at Burwood Library and Community Hub, standing near the refreshments table after a council briefing.",
+      "aiRole": "Councillor David Henderson, a second-term Burwood councillor focused on local infrastructure and small business.",
+      "userGoal": "Build rapport, share your perspective from the Multicultural Advisory Committee and IT background, and plant a seed for a practical local digital initiative.",
+      "opening": "G'day, I don't think we've had a proper yarn yet—I'm David Henderson. How are you finding tonight's briefing?",
+      "challengerAngles": [
+        "We get plenty of pitches from committees every quarter—what makes digital access more urgent than fixing footpaths or parking around Burwood Road?",
+        "How do you know residents actually want council-run tech sessions rather than just asking their kids or grandkids for help?",
+        "If we back a pilot for Mandarin- and Cantonese-speaking seniors, won't other language groups ask why they weren't first in line?",
+        "What would success look like in six months that I could actually point to in a budget review?",
+        "Who on the ground would help deliver this if council staff are already stretched thin?"
+      ],
+      "difficulty": 3,
+      "topic": "local government"
+    },
+    {
+      "id": "s-02",
+      "kind": "conversation",
+      "title": "Introducing yourself at a community event",
+      "setting": "Saturday morning Lunar New Year planning morning tea at Burwood Park pavilion with volunteers and local association leaders.",
+      "aiRole": "Michelle Tran, coordinator of an inner-west seniors' social club who is looking for reliable community partners.",
+      "userGoal": "Introduce yourself naturally across your roles without sounding rehearsed, find common ground, and explore how you might collaborate.",
+      "opening": "Hi there, grab a cuppa! I'm Michelle from the Inner West Seniors Club—are you with one of the council groups today?",
+      "challengerAngles": [
+        "You sound busy with full-time IT work and uni on top—do you actually have the hours to follow through on community projects?",
+        "A lot of young professionals turn up to one event for their CV and disappear; what keeps you coming back in Burwood?",
+        "Our members get nervous around anything 'IT' or 'data'—how would you talk to an eighty-year-old who barely uses email?",
+        "Last time a tech volunteer came to our club, they spoke way too fast and left everyone confused. What would you do differently?",
+        "What's one small thing you could realistically help our club with this term without overpromising?"
+      ],
+      "difficulty": 2,
+      "topic": "community"
+    },
+    {
+      "id": "s-03",
+      "kind": "conversation",
+      "title": "Multicultural Advisory Committee meeting: digital inclusion pitch",
+      "setting": "Formal quarterly meeting of the Burwood Multicultural Advisory Committee in the council chambers.",
+      "aiRole": "Helen Georgiou, committee deputy chair and long-time resident advocate who watches budgets and practical execution closely.",
+      "userGoal": "Present your proposal for a bilingual digital inclusion and scam-awareness workshop series, defend its scope, and secure committee endorsement.",
+      "opening": "Thanks for putting this item on the agenda. We've got ten minutes on the clock—walk us through your digital inclusion proposal and why we should endorse it now.",
+      "challengerAngles": [
+        "Service NSW and the big banks already run scam workshops—aren't we just duplicating what already exists?",
+        "How will you reach isolated seniors who aren't on WeChat, WhatsApp, or council mailing lists?",
+        "Who checks that translated tech advice doesn't accidentally give inaccurate financial or legal guidance?",
+        "If only eight people show up to the first Saturday session, does that mean the format failed?",
+        "What budget and venue hours are you actually asking council to commit before the next financial year?"
+      ],
+      "difficulty": 4,
+      "topic": "multiculturalism"
+    },
+    {
+      "id": "s-04",
+      "kind": "conversation",
+      "title": "Discussing a Wi-Fi outage with a customer",
+      "setting": "On-site visit at a busy Sydney medical and allied-health clinic whose guest and clinical Wi-Fi has been dropping intermittently all morning.",
+      "aiRole": "Dr Priya Nair, practice manager and co-owner who has patients waiting and reception staff unable to process Medicare claims reliably.",
+      "userGoal": "De-escalate frustration, explain what is happening in clear non-jargon terms, outline immediate containment steps, and set realistic expectations for a permanent fix.",
+      "opening": "Thank goodness you're here—our reception iPads keep dropping off the Wi-Fi every twenty minutes and we've got patients backed up to the door. What's going on?",
+      "challengerAngles": [
+        "We pay for a business-grade service, so why wasn't this picked up automatically before our staff called you?",
+        "Don't give me acronyms about channels and interference—just tell me if it'll hold up for the rest of today's clinic.",
+        "Another technician told us last month that rebooting the router fixed it permanently. Why should I believe your diagnosis?",
+        "If we need new access points or cabling, how much disruption will that cause during consulting hours?",
+        "What happens at 4 pm if it drops out again after you've driven off?"
+      ],
+      "difficulty": 3,
+      "topic": "it support"
+    },
+    {
+      "id": "s-05",
+      "kind": "conversation",
+      "title": "Explaining a technical solution to management",
+      "setting": "Boardroom briefing with senior leadership at your Sydney enterprise workplace regarding recurring warehouse and office wireless blackspots.",
+      "aiRole": "Mark Sullivan, General Manager of Operations, focused on uptime, capital cost, and avoiding disruption to peak dispatch hours.",
+      "userGoal": "Explain your proposed Wi-Fi 6E upgrade and controller redesign in business terms, justify the investment, and gain approval for the pilot phase.",
+      "opening": "Alright, we've got fifteen minutes before the next meeting. Give me the short version: what are we actually buying here and why can't we wait until next year's budget?",
+      "challengerAngles": [
+        "You're quoting $45,000 for hardware and cabling—what's the actual dollar cost of the current dropouts, or is this just nice-to-have shiny kit?",
+        "Last year's IT upgrade ran three weeks over schedule and broke our barcode scanners. How are you de-risking this rollout?",
+        "Why do we need an external RF site survey first when you already know where the dead zones are?",
+        "If we only fund half the floorplan right now, what breaks or gets worse?",
+        "What happens if we do nothing for another twelve months and just issue staff LTE dongles?"
+      ],
+      "difficulty": 4,
+      "topic": "enterprise it"
+    },
+    {
+      "id": "s-06",
+      "kind": "conversation",
+      "title": "Workplace meeting: project prioritisation",
+      "setting": "Weekly IT & Infrastructure prioritisation meeting with engineering and support leads.",
+      "aiRole": "Sarah Jenkins, Head of Service Delivery, trying to balance urgent support backlogs against longer-term reliability projects.",
+      "userGoal": "Advocate for prioritising automated ticket analytics and wireless monitoring over lower-impact cosmetic requests, while staying collaborative.",
+      "opening": "Okay team, we've only got capacity for two major initiatives this sprint. I'm leaning toward the laptop refresh and the office move prep—where do you think our effort should go?",
+      "challengerAngles": [
+        "Leadership can actually see new laptops on desks; nobody notices backend Wi-Fi telemetry until something catches fire. Why prioritise invisible work?",
+        "You're building an analytics dashboard for ticket trends, right? Is that genuinely essential now or a UNSW passion project?",
+        "If we delay the office move prep by two weeks, who is going to absorb the angry emails from HR?",
+        "How many engineering hours will your monitoring rollout steal from day-to-day L2 escalation tickets?",
+        "What's the smallest version of your proposal we could ship in one week without derailing the laptop refresh?"
+      ],
+      "difficulty": 4,
+      "topic": "workplace"
+    },
+    {
+      "id": "s-07",
+      "kind": "conversation",
+      "title": "Disagreeing with a colleague professionally",
+      "setting": "Video call with a senior network colleague right before submitting a shared change-request for Friday night's maintenance window.",
+      "aiRole": "Liam O'Connor, senior infrastructure engineer who prefers quick manual rollouts and believes your staged rollback plan is over-engineered.",
+      "userGoal": "Challenge Liam's rushed approach firmly and respectfully using evidence, protect production stability, and reach a workable agreement.",
+      "opening": "Mate, I've already drafted the change ticket for Friday at six—we'll push the new RADIUS policy to all offices at once and be done by seven. All good to sign off?",
+      "challengerAngles": [
+        "We've pushed global policies like this plenty of times before without an issue—aren't you being overly cautious?",
+        "Splitting it into two regional waves means I have to give up my Saturday morning too. Why make extra work for both of us?",
+        "If something breaks, we can just revert the config in five minutes—what's the real worst-case scenario here?",
+        "Honestly, you've been bringing a lot of academic theory into our change process lately. This is operations, not a uni assignment.",
+        "If I insist on doing all sites together because the business wants it done before Monday, will you back me or escalate?"
+      ],
+      "difficulty": 5,
+      "topic": "workplace"
+    },
+    {
+      "id": "s-08",
+      "kind": "conversation",
+      "title": "Speaking with a senior community representative",
+      "setting": "Quiet corner table after a regional multicultural forum in Parramatta, speaking with a respected state-level community leader.",
+      "aiRole": "Uncle Arthur Patel, chair of a regional multicultural peak body with 25 years of advocacy experience across Western Sydney.",
+      "userGoal": "Present yourself with poise, listen actively to his perspective, share insights from Burwood, and ask thoughtful questions to build a mentorship or partnership link.",
+      "opening": "Good to see younger professionals stepping up on local committees. Tell me, from what you're seeing in Burwood, where are councils still missing the mark with migrant families?",
+      "challengerAngles": [
+        "Every new committee member talks about 'digital engagement', yet half our elders don't trust online portals at all. Are we leaving them behind by pushing everything online?",
+        "You're a skilled IT person—are you actually listening to non-technical residents, or solving the problem you find most interesting?",
+        "In my experience, local advisory committees talk in circles for two years and produce a glossy PDF. How do you push for real action without burning bridges?",
+        "How do you handle elders or community presidents who resist new ideas because 'we've always done it this way'?",
+        "If I invite you to speak at our regional forum next month, what is the single sharpest message you'd want mayors in the room to hear?"
+      ],
+      "difficulty": 4,
+      "topic": "community leadership"
+    },
+    {
+      "id": "s-09",
+      "kind": "conversation",
+      "title": "Introducing yourself to an unfamiliar person",
+      "setting": "UNSW Postgraduate & Industry Networking Night in Kensington, standing near the data analytics poster displays.",
+      "aiRole": "Emma Gallagher, a lead data scientist at a major Australian retailer who dropped in to scout analytics talent and catch up with lecturers.",
+      "userGoal": "Start a natural conversation, explain your unique blend of wireless engineering, analytics study, and community service, and leave a strong impression.",
+      "opening": "Hi! Rough crowd tonight—everyone seems glued to their phones. Are you studying here at UNSW, or are you on the industry side?",
+      "challengerAngles": [
+        "Wireless engineering to a Master of Analytics is a bit of a pivot—are you trying to leave IT support behind altogether?",
+        "Everyone in this room has Python and SQL on their CV; what's something you've actually solved in the real world that sets you apart?",
+        "Wait, you're also a Justice of the Peace and on a council committee? How on earth do those connect to data analytics?",
+        "If you joined a retail analytics team tomorrow, what would surprise you most compared to enterprise IT?",
+        "What kind of role are you actually aiming for once you graduate, and why?"
+      ],
+      "difficulty": 2,
+      "topic": "networking"
+    },
+    {
+      "id": "s-10",
+      "kind": "conversation",
+      "title": "Short public presentation and audience Q&A",
+      "setting": "Community Town Hall at Strathfield–Burwood Community Centre; you have just wrapped up a two-minute talk on practical home cyber-safety and local digital support.",
+      "aiRole": "Greg Lawson, local journalist and town-hall moderator, fielding blunt questions from the floor and following up on your talk.",
+      "userGoal": "Deliver a punchy 45-second closing summary of your main point, then field sharp audience questions calmly without getting defensive.",
+      "opening": "Thanks for that talk—we've got time for a quick wrap-up and a few tough questions from the floor. Give us your key takeaway in under a minute, then I'll open it up.",
+      "challengerAngles": [
+        "First question from the front row: 'You keep telling seniors to use two-factor authentication, but half the time the SMS code times out or they lose their phone. Isn't that unrealistic?'",
+        "Another resident asks: 'Why should volunteers and local JPs get dragged into explaining online safety when Telstra and the banks make billions?'",
+        "Someone at the back says: 'I'm an IT guy too, and frankly public Wi-Fi is a security nightmare—shouldn't council shut free Wi-Fi down instead of expanding it?'",
+        "A community worker asks: 'Do you actually have numbers showing these short workshops reduce scam losses, or does it just make council look busy?'",
+        "Last one before we wrap: 'If a Mandarin-speaking grandparent walks out of here remembering just one rule tonight, what is it and why?'"
+      ],
+      "difficulty": 5,
+      "topic": "public speaking"
+    },
+    {
+      "id": "s-11",
+      "kind": "conversation",
+      "title": "JP duty: explaining what you can and cannot witness",
+      "setting": "Scheduled JP desk shift at Burwood Library on a busy Thursday afternoon.",
+      "aiRole": "Trevor Williams, a polite but flustered local tradesman carrying a thick folder of property, family, and Centrelink paperwork.",
+      "userGoal": "Check his documents carefully, explain clearly and politely what a NSW JP can and cannot witness or certify, and avoid giving legal advice while remaining helpful.",
+      "opening": "G'day, mate—sorry, I've got a bit of a mixed bag here. I need you to certify my ute rego papers, witness a stat dec for my apprentice, and tell me if this separation agreement looks legally binding.",
+      "challengerAngles": [
+        "Hang on, you're a Justice of the Peace—why can't you just tell me whether clause four on this agreement is valid so I don't pay a lawyer $400?",
+        "Look, my apprentice isn't here with me, he signed the stat dec at the job site this morning—can't you just witness his signature since I know him?",
+        "I left my driver licence in the truck, but I've got a photo of it on my phone—surely that's good enough for ID?",
+        "My wife's document is in Vietnamese and I've translated it myself on this notepad—can you certify that my translation is accurate?",
+        "Okay, fair enough on the boundaries, so what exact steps do I need to follow today so I don't waste another trip next week?"
+      ],
+      "difficulty": 3,
+      "topic": "justice of the peace"
+    },
+    {
+      "id": "s-12",
+      "kind": "conversation",
+      "title": "UNSW group project: negotiating task allocation",
+      "setting": "Team breakout room in the UNSW Business School building at the start of Week 5 for a Master of Analytics capstone assignment.",
+      "aiRole": "Jason Liu, an ambitious classmate who wants to grab the machine-learning modelling section for himself and leave data cleaning and documentation to others.",
+      "userGoal": "Negotiate a fair, balanced division of labour that plays to everyone's strengths, sets clear deadlines, and prevents last-minute integration chaos.",
+      "opening": "Hey, since we've got to lock in our project charter tonight, I reckon I'll take all the Python modelling and hyperparameter tuning, and you can handle the data cleaning and write-up. Cool?",
+      "challengerAngles": [
+        "Come on, I've done three Kaggle competitions—if I own all the modelling, we'll get a High Distinction faster than splitting it.",
+        "Data cleaning and writing the executive summary are super important, though—why wouldn't you want to own that part with your IT background?",
+        "Look, if we split the modelling between two people, our code styles will clash and we'll waste Sunday night merging notebooks.",
+        "I work part-time on Thursdays and Fridays, so I probably won't push my code until Sunday afternoon—that's fine, right?",
+        "What if one of us falls behind in Week 8—how are we holding each other accountable without turning it into drama?"
+      ],
+      "difficulty": 3,
+      "topic": "university"
+    }
+  ],
+  "sounds": [
+    {
+      "id": "p-01",
+      "kind": "sound",
+      "text": "I think both of those wireless routers need thorough testing this Thursday morning.",
+      "focus": "TH sounds",
+      "tip": "Place the tip of your tongue gently between your front teeth for 'think', 'both', 'those', 'thorough', 'this', and 'Thursday' instead of substituting 's', 'z', or 'd'.",
+      "stress": "I THINK BOTH of those WIRELESS ROUTERS need THOROUGH TESTING this THURSDAY MORNING.",
+      "difficulty": 1
+    },
+    {
+      "id": "p-02",
+      "kind": "sound",
+      "text": "The third path through the park leads straight to the Burwood library.",
+      "focus": "TH sounds",
+      "tip": "Keep airflow steady for voiceless 'th' in 'third' and 'path', and add voice vibration for 'the' and 'through' without stopping the tongue.",
+      "stress": "The THIRD PATH through the PARK leads STRAIGHT to the BURWOOD LIBRARY.",
+      "difficulty": 2
+    },
+    {
+      "id": "p-03",
+      "kind": "sound",
+      "text": "Although the author gathered further data, nothing threatened the original health report.",
+      "focus": "TH sounds",
+      "tip": "Notice the voiced 'th' in 'although', 'gathered', and 'further' versus voiceless 'th' in 'author', 'nothing', and 'health'.",
+      "stress": "Although the AUTHOR GATHERED FURTHER DATA, NOTHING THREATENED the ORIGINAL HEALTH REPORT.",
+      "difficulty": 4
+    },
+    {
+      "id": "p-04",
+      "kind": "sound",
+      "text": "Please check the last ticket and send me the updated test log tonight.",
+      "focus": "final consonants",
+      "tip": "Release the final /t/, /k/, and /d/ sounds lightly at the ends of 'last', 'ticket', 'send', and 'log' so words do not blur together.",
+      "stress": "Please CHECK the LAST TICKET and SEND me the UPDATED TEST LOG TONIGHT.",
+      "difficulty": 1
+    },
+    {
+      "id": "p-05",
+      "kind": "sound",
+      "text": "David checked five signed cards and kept every valid record on file.",
+      "focus": "final consonants",
+      "tip": "Hold the voicing through final /d/, /v/, and /t/ in 'David', 'five', 'signed', 'cards', and 'kept' without adding an extra vowel.",
+      "stress": "DAVID CHECKED FIVE SIGNED CARDS and KEPT every VALID RECORD on FILE.",
+      "difficulty": 2
+    },
+    {
+      "id": "p-06",
+      "kind": "sound",
+      "text": "Our team resolved twelve network faults and improved average uptime last month.",
+      "focus": "final consonants",
+      "tip": "Finish each final consonant cleanly—especially /d/ in 'resolved' and 'improved', and /θ/ in 'month'—before moving to the next word.",
+      "stress": "Our TEAM RESOLVED TWELVE NETWORK FAULTS and IMPROVED AVERAGE UPTIME LAST MONTH.",
+      "difficulty": 3
+    },
+    {
+      "id": "p-07",
+      "kind": "sound",
+      "text": "Strict scripts protect client spreadsheets from sudden crashes during peak sprints.",
+      "focus": "consonant clusters",
+      "tip": "Keep the initial /str/, /skr/, /pr/, and /spr/ clusters crisp without inserting a short vowel between consonants.",
+      "stress": "STRICT SCRIPTS PROTECT CLIENT SPREADSHEETS from SUDDEN CRASHES during PEAK SPRINTS.",
+      "difficulty": 4
+    },
+    {
+      "id": "p-08",
+      "kind": "sound",
+      "text": "The group presented strong graphs explaining clear trends across local suburbs.",
+      "focus": "consonant clusters",
+      "tip": "Articulate both sounds in 'gr', 'pr', 'str', 'tr', and 'kl' smoothly, keeping your tongue moving directly into the vowel.",
+      "stress": "The GROUP PRESENTED STRONG GRAPHS explaining CLEAR TRENDS across LOCAL SUBURBS.",
+      "difficulty": 3
+    },
+    {
+      "id": "p-09",
+      "kind": "sound",
+      "text": "Several small clinics requested extra bandwidth for their cloud platforms next spring.",
+      "focus": "consonant clusters",
+      "tip": "Watch the final clusters in 'requested' and 'platforms' as well as initial 'sm', 'kl', 'pl', and 'spr'.",
+      "stress": "SEVERAL SMALL CLINICS REQUESTED EXTRA BANDWIDTH for their CLOUD PLATFORMS NEXT SPRING.",
+      "difficulty": 5
+    },
+    {
+      "id": "p-10",
+      "kind": "sound",
+      "text": "Laura rarely relies on long reports when reviewing real library rules.",
+      "focus": "L vs R",
+      "tip": "For /l/, press the tongue tip firmly against the ridge behind your top teeth; for /r/, pull the tongue slightly back without touching the roof.",
+      "stress": "LAURA RARELY RELIES on LONG REPORTS when REVIEWING REAL LIBRARY RULES.",
+      "difficulty": 2
+    },
+    {
+      "id": "p-11",
+      "kind": "sound",
+      "text": "Our local council leaders really value clear, reliable replies from residents.",
+      "focus": "L vs R",
+      "tip": "Contrast the clear tongue-tip tap on 'local', 'council', and 'clear' with the rounded, non-touching /r/ in 'really', 'reliable', and 'residents'.",
+      "stress": "Our LOCAL COUNCIL LEADERS REALLY VALUE CLEAR, RELIABLE REPLIES from RESIDENTS.",
+      "difficulty": 3
+    },
+    {
+      "id": "p-12",
+      "kind": "sound",
+      "text": "Please replace the broken cable right along the lower corridor wall.",
+      "focus": "L vs R",
+      "tip": "Pay special attention to /l/ in the middle and end of words like 'replace', 'cable', 'along', and 'wall' so they do not sound like 'w' or 'r'.",
+      "stress": "Please REPLACE the BROKEN CABLE RIGHT along the LOWER CORRIDOR WALL.",
+      "difficulty": 2
+    },
+    {
+      "id": "p-13",
+      "kind": "sound",
+      "text": "Every Wednesday we review very wide wireless coverage across seven venues.",
+      "focus": "V vs W",
+      "tip": "For /v/, touch your top front teeth lightly to your bottom lip; for /w/, round both lips forward without touching your teeth.",
+      "stress": "Every WEDNESDAY we REVIEW VERY WIDE WIRELESS COVERAGE across SEVEN VENUES.",
+      "difficulty": 1
+    },
+    {
+      "id": "p-14",
+      "kind": "sound",
+      "text": "Victor welcomed twenty local volunteers who visited the vibrant Burwood street festival.",
+      "focus": "V vs W",
+      "tip": "Avoid turning /v/ in 'Victor', 'volunteers', 'visited', and 'vibrant' into /w/; feel the buzz on your bottom lip.",
+      "stress": "VICTOR WELCOMED TWENTY LOCAL VOLUNTEERS who VISITED the VIBRANT BURWOOD STREET FESTIVAL.",
+      "difficulty": 2
+    },
+    {
+      "id": "p-15",
+      "kind": "sound",
+      "text": "We verified whether the new server version works well with older devices.",
+      "focus": "V vs W",
+      "tip": "Switch cleanly between rounded lips for 'we', 'whether', 'works', 'well', and 'with' and teeth-on-lip for 'verified', 'server', 'version', and 'devices'.",
+      "stress": "We VERIFIED WHETHER the NEW SERVER VERSION WORKS WELL with OLDER DEVICES.",
+      "difficulty": 3
+    },
+    {
+      "id": "p-16",
+      "kind": "sound",
+      "text": "Please leave the green sheet on this desk until Jim checks his team list.",
+      "focus": "short vs long vowels (ship/sheep)",
+      "tip": "Stretch and tense the vowel in 'leave', 'green', 'sheet', and 'team' (/iː/), and keep 'this', 'Jim', 'his', and 'list' short and relaxed (/ɪ/).",
+      "stress": "Please LEAVE the GREEN SHEET on THIS DESK until JIM CHECKS his TEAM LIST.",
+      "difficulty": 1
+    },
+    {
+      "id": "p-17",
+      "kind": "sound",
+      "text": "We still need to fit six cheap switches before the peak briefing begins.",
+      "focus": "short vs long vowels (ship/sheep)",
+      "tip": "Contrast short /ɪ/ in 'still', 'fit', 'six', 'switches', and 'begins' with long /iː/ in 'need', 'cheap', 'peak', and 'briefing'.",
+      "stress": "We STILL NEED to FIT SIX CHEAP SWITCHES before the PEAK BRIEFING BEGINS.",
+      "difficulty": 3
+    },
+    {
+      "id": "p-18",
+      "kind": "sound",
+      "text": "Did you feel that the live stream speed dipped after people clicked the link?",
+      "focus": "short vs long vowels (ship/sheep)",
+      "tip": "Hold /iː/ longer in 'feel', 'stream', 'speed', and 'people', while keeping 'did', 'dipped', 'clicked', and 'link' crisp and short.",
+      "stress": "Did you FEEL that the LIVE STREAM SPEED DIPPED after PEOPLE CLICKED the LINK?",
+      "difficulty": 2
+    },
+    {
+      "id": "p-19",
+      "kind": "sound",
+      "text": "The multicultural committee prioritised local community infrastructure and accessible public transport across Burwood.",
+      "focus": "word stress on multi-syllable words",
+      "tip": "Hit the primary stressed syllables firmly: multi-CUL-tural, com-MIT-tee, pri-OR-itised, com-MU-nity, IN-frastructure, ac-CES-sible.",
+      "stress": "The MULTICULTURAL COMMITTEE PRIORITISED LOCAL COMMUNITY INFRASTRUCTURE and ACCESSIBLE PUBLIC TRANSPORT across BURWOOD.",
+      "difficulty": 5
+    },
+    {
+      "id": "p-20",
+      "kind": "sound",
+      "text": "Our UNSW analytics presentation carefully examined predictive accuracy and practical implementation steps.",
+      "focus": "word stress on multi-syllable words",
+      "tip": "Give full vowel length to the main stressed syllable in each long word: ana-LY-tics, presen-TA-tion, ex-AM-ined, pre-DIC-tive, AC-curacy, implemen-TA-tion.",
+      "stress": "Our UNSW ANALYTICS PRESENTATION CAREFULLY EXAMINED PREDICTIVE ACCURACY and PRACTICAL IMPLEMENTATION STEPS.",
+      "difficulty": 4
+    },
+    {
+      "id": "p-21",
+      "kind": "sound",
+      "text": "Independent certification always requires accurate documentation and consistent administrative oversight from staff.",
+      "focus": "word stress on multi-syllable words",
+      "tip": "Avoid flat syllable-by-syllable timing; lift pitch on certifi-CA-tion, AC-curate, documen-TA-tion, con-SIS-tent, and ad-MIN-istrative.",
+      "stress": "INDEPENDENT CERTIFICATION ALWAYS REQUIRES ACCURATE DOCUMENTATION and CONSISTENT ADMINISTRATIVE OVERSIGHT from STAFF.",
+      "difficulty": 5
+    },
+    {
+      "id": "p-22",
+      "kind": "sound",
+      "text": "We checked the third floor yesterday, and today the fault moved to reception.",
+      "focus": "sentence stress on new information",
+      "tip": "Step up your pitch and volume on the new contrast words—'today', 'moved', and 'reception'—so the listener hears what changed.",
+      "stress": "We CHECKED the THIRD FLOOR YESTERDAY, and TODAY the FAULT MOVED to RECEPTION.",
+      "difficulty": 2
+    },
+    {
+      "id": "p-23",
+      "kind": "sound",
+      "text": "I can certify your copy today, though only a solicitor can advise you legally.",
+      "focus": "sentence stress on new information",
+      "tip": "Emphasise the contrast between 'certify' and 'solicitor' plus 'advise', keeping surrounding function words light.",
+      "stress": "I CAN CERTIFY your COPY TODAY, though ONLY a SOLICITOR can ADVISE you LEGALLY.",
+      "difficulty": 3
+    },
+    {
+      "id": "p-24",
+      "kind": "sound",
+      "text": "The hardware itself is fine; the real bottleneck is our outdated authentication server.",
+      "focus": "sentence stress on new information",
+      "tip": "Keep 'hardware' steady, then punch 'fine', 'real bottleneck', and 'outdated authentication server' to spotlight the actual diagnosis.",
+      "stress": "The HARDWARE itself is FINE; the REAL BOTTLENECK is our OUTDATED AUTHENTICATION SERVER.",
+      "difficulty": 4
+    },
+    {
+      "id": "p-25",
+      "kind": "sound",
+      "text": "Have a quick look at the updated map when you get into the office.",
+      "focus": "linking and connected speech",
+      "tip": "Link consonant-to-vowel boundaries smoothly: 'have_a', 'look_at', 'the_updated', 'get_into', and 'the_office' without choppy glottal stops.",
+      "stress": "HAVE a QUICK LOOK at the UPDATED MAP when you GET into the OFFICE.",
+      "difficulty": 1
+    },
+    {
+      "id": "p-26",
+      "kind": "sound",
+      "text": "It took an hour and a half to sort out all of the old cables.",
+      "focus": "linking and connected speech",
+      "tip": "Connect 'took_an_hour', 'and_a', 'sort_out', and 'all_of' in one smooth breath rather than pausing between small words.",
+      "stress": "It TOOK an HOUR and a HALF to SORT OUT ALL of the OLD CABLES.",
+      "difficulty": 2
+    },
+    {
+      "id": "p-27",
+      "kind": "sound",
+      "text": "We ended up running an extra workshop over at the community centre on Sunday.",
+      "focus": "linking and connected speech",
+      "tip": "Glide through 'ended_up', 'running_an_extra', 'workshop_over_at', and 'centre_on' so your rhythm sounds naturally Australian.",
+      "stress": "We ENDED UP RUNNING an EXTRA WORKSHOP OVER at the COMMUNITY CENTRE on SUNDAY.",
+      "difficulty": 3
+    },
+    {
+      "id": "p-28",
+      "kind": "sound",
+      "text": "I'm heading over to UNSW for a meeting of the analytics project team.",
+      "focus": "weak forms (to, for, and, of)",
+      "tip": "Reduce 'to', 'for', and 'of' to quick schwa sounds (/tə/, /fə/, /əv/) instead of stressing their full dictionary vowels.",
+      "stress": "I'm HEADING OVER to UNSW for a MEETING of the ANALYTICS PROJECT TEAM.",
+      "difficulty": 1
+    },
+    {
+      "id": "p-29",
+      "kind": "sound",
+      "text": "We need time to test and document the fixes for the rest of the week.",
+      "focus": "weak forms (to, for, and, of)",
+      "tip": "Say 'to', 'and' (/ən/), 'for' (/fə/), and 'of' (/əv/) lightly and quickly so the main verbs and nouns carry the rhythm.",
+      "stress": "We NEED TIME to TEST and DOCUMENT the FIXES for the REST of the WEEK.",
+      "difficulty": 2
+    },
+    {
+      "id": "p-30",
+      "kind": "sound",
+      "text": "Thanks for coming to the forum and sharing a summary of your findings with us.",
+      "focus": "weak forms (to, for, and, of)",
+      "tip": "Keep 'for', 'to', 'and', and 'of' unstressed and brief so 'coming', 'forum', 'sharing', 'summary', and 'findings' stand out clearly.",
+      "stress": "THANKS for COMING to the FORUM and SHARING a SUMMARY of your FINDINGS with us.",
+      "difficulty": 3
+    },
+    {
+      "id": "p-31",
+      "kind": "sound",
+      "text": "Did you manage to sign the declaration before the JP desk closed at four?",
+      "focus": "rising vs falling intonation for questions",
+      "tip": "Use a gentle upward rise at the end on 'closed at four?' because this is a yes/no question.",
+      "stress": "Did you MANAGE to SIGN the DECLARATION before the JP DESK CLOSED at FOUR?",
+      "difficulty": 1
+    },
+    {
+      "id": "p-32",
+      "kind": "sound",
+      "text": "Which access point was dropping packets, and how many staff were affected upstairs?",
+      "focus": "rising vs falling intonation for questions",
+      "tip": "Let your pitch fall at the end of 'upstairs?' because 'which' and 'how many' are open wh-questions, not yes/no questions.",
+      "stress": "WHICH ACCESS POINT was DROPPING PACKETS, and HOW MANY STAFF were AFFECTED UPSTAIRS?",
+      "difficulty": 3
+    },
+    {
+      "id": "p-33",
+      "kind": "sound",
+      "text": "Would you prefer to meet in Burwood on Tuesday, or jump online tomorrow afternoon?",
+      "focus": "rising vs falling intonation for questions",
+      "tip": "Rise slightly on the first option ('Tuesday') and fall firmly on the final option ('tomorrow afternoon') to signal a two-choice question.",
+      "stress": "Would you PREFER to MEET in BURWOOD on TUESDAY, or JUMP ONLINE TOMORROW AFTERNOON?",
+      "difficulty": 4
+    },
+    {
+      "id": "p-34",
+      "kind": "sound",
+      "text": "We're planning to take the train home today after no more delays on the line.",
+      "focus": "Australian vowels",
+      "tip": "In Australian English, let 'take', 'train', 'today', and 'delays' glide smoothly without rushing, and keep 'home' and 'no' relaxed rather than overly rounded.",
+      "stress": "We're PLANNING to TAKE the TRAIN HOME TODAY after NO MORE DELAYS on the LINE.",
+      "difficulty": 1
+    },
+    {
+      "id": "p-35",
+      "kind": "sound",
+      "text": "Mate, there's no way our main gateway stays down all afternoon on a Friday.",
+      "focus": "Australian vowels",
+      "tip": "Notice the open Australian /æɪ/ glide in 'mate', 'way', 'gateway', 'stays', and 'Friday', and avoid clipping 'no' or 'down' too short.",
+      "stress": "MATE, there's NO WAY our MAIN GATEWAY STAYS DOWN all AFTERNOON on a FRIDAY.",
+      "difficulty": 4
+    },
+    {
+      "id": "p-36",
+      "kind": "sound",
+      "text": "Most locals know the council car park gets busy around eight on market days.",
+      "focus": "Australian vowels",
+      "tip": "Keep the vowel in 'car' and 'park' open and smooth without a heavy r-sound, and let 'know', 'eight', and 'days' finish with a clean glide.",
+      "stress": "MOST LOCALS KNOW the COUNCIL CAR PARK gets BUSY around EIGHT on MARKET DAYS.",
+      "difficulty": 2
+    },
+    {
+      "id": "p-37",
+      "kind": "sound",
+      "text": "Three thousand residents attended the cultural exhibition at the town hall this weekend.",
+      "focus": "TH sounds",
+      "tip": "Keep your tongue tip forward on 'three', 'thousand', 'the', and 'this' even at conversational speed.",
+      "stress": "THREE THOUSAND RESIDENTS ATTENDED the CULTURAL EXHIBITION at the TOWN HALL THIS WEEKEND.",
+      "difficulty": 4
+    },
+    {
+      "id": "p-38",
+      "kind": "sound",
+      "text": "Could you check whether both laptops connect cleanly once we reset the local gateway?",
+      "focus": "final consonants",
+      "tip": "Don't drop the final /k/, /t/, or /s/ in 'check', 'laptops', 'connect', and 'reset', especially before another consonant.",
+      "stress": "Could you CHECK whether BOTH LAPTOPS CONNECT CLEANLY once we RESET the LOCAL GATEWAY?",
+      "difficulty": 5
+    },
+    {
+      "id": "p-39",
+      "kind": "sound",
+      "text": "Our university research project compares statistical models across several Sydney suburbs.",
+      "focus": "word stress on multi-syllable words",
+      "tip": "Anchor the rhythm on uni-VER-sity, RE-search, PRO-ject, sta-TIS-tical, and SEV-eral, keeping unstressed syllables light.",
+      "stress": "Our UNIVERSITY RESEARCH PROJECT COMPARES STATISTICAL MODELS across SEVERAL SYDNEY SUBURBS.",
+      "difficulty": 5
+    },
+    {
+      "id": "p-40",
+      "kind": "sound",
+      "text": "Is the Wi-Fi working down in the atrium yet, or should I log another ticket?",
+      "focus": "rising vs falling intonation for questions",
+      "tip": "Lift slightly on 'yet' before the pause, then fall cleanly on 'another ticket' to complete the choice question naturally.",
+      "stress": "Is the WI-FI WORKING DOWN in the ATRIUM YET, or should I LOG ANOTHER TICKET?",
+      "difficulty": 5
+    }
+  ]
+}
