@@ -246,10 +246,10 @@ export class Repo {
     this.db.prepare('UPDATE attempts SET self_notes=? WHERE id=?').run(notes, attemptId);
   }
 
-  previousFix(attempt: Attempt): string | undefined {
-    if (attempt.attemptNo < 2) return undefined;
-    const prev = this.db.prepare('SELECT analysis FROM attempts WHERE exercise_id=? AND attempt_no=?').get(attempt.exerciseId, attempt.attemptNo - 1) as any;
-    return parse<Analysis>(prev?.analysis)?.fixNext;
+  previousAttempt(attempt: Attempt): { fix?: string; transcript?: string } {
+    if (attempt.attemptNo < 2) return {};
+    const prev = this.db.prepare('SELECT analysis, transcript FROM attempts WHERE exercise_id=? AND attempt_no=?').get(attempt.exerciseId, attempt.attemptNo - 1) as any;
+    return { fix: parse<Analysis>(prev?.analysis)?.fixNext, transcript: parse<Transcript>(prev?.transcript)?.text };
   }
 
   private recordMeasured(sourceId: string, am: AudioMetrics, tm: TextMetrics | null, difficulty: number) {

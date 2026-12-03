@@ -28,6 +28,8 @@ export interface AnalyseInput {
   background?: string;
   /** Previous attempt's fixNext, to check whether it was applied. */
   previousFix?: string;
+  /** Previous attempt's transcript, so improvement claims are checked against evidence. */
+  previousTranscript?: string;
 }
 
 export interface FeedbackProvider {

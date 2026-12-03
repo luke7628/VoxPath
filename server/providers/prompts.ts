@@ -13,12 +13,20 @@ Rules:
 - Pronunciation: you must NOT claim specific pronunciation errors from a transcript. If you received audio, you may note at most two clearly audible, general observations and must say this is not phoneme-level analysis.
 - Do not make psychological or personality judgments from the voice.`;
 
+function retryBlock(i: AnalyseInput): string {
+  if (!i.previousFix) return '';
+  return `THIS IS A RETRY OF THE SAME QUESTION. In the previous attempt the speaker was told: "${i.previousFix}"
+PREVIOUS TRANSCRIPT: """${i.previousTranscript ?? '(unavailable)'}"""
+Compare the two transcripts. Begin "fixNext" by stating whether that instruction was applied, quoting evidence from the new transcript. If the wording is essentially unchanged, say so plainly. Never claim an improvement the transcripts do not show. Score this attempt by exactly the same standard as a first attempt.
+`;
+}
+
 export function analysePrompt(i: AnalyseInput): string {
   return `${COACH_RULES}
 
 TASK TYPE: ${i.task.variant} (difficulty ${i.task.difficulty}/5)
 ${i.task.context ? `CONTEXT: ${i.task.context}\n` : ''}QUESTION: ${i.task.prompt}
-${i.background ? `SPEAKER BACKGROUND (for relevance only): ${i.background}\n` : ''}${i.previousFix ? `IN THE PREVIOUS ATTEMPT THE SPEAKER WAS TOLD TO: "${i.previousFix}". Say in "fixNext" whether they applied it, then give the next fix.\n` : ''}
+${i.background ? `SPEAKER BACKGROUND (for relevance only): ${i.background}\n` : ''}${retryBlock(i)}
 TRANSCRIPT (automatic speech recognition, may contain recognition errors):
 """${i.transcript}"""
 

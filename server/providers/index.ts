@@ -13,7 +13,7 @@ export interface ProviderConfig {
 
 export const DEFAULT_MODEL = 'gemini-3.8-flash';
 export const DEFAULT_STT_MODEL = 'gemini-3.5-transcribe';
-export const DEFAULT_FALLBACKS = 'gemini-3.5-flash,gemini-flash-latest,gemini-3.1-flash-lite';
+export const DEFAULT_FALLBACKS = 'gemini-3-flash-preview,gemini-3.5-flash,gemini-3.5-flash-lite,gemini-flash-lite-latest';
 
 /** Build providers from env. Falls back to the clearly-labelled mock when no key is set. */
 export function createProviders(cfg: ProviderConfig): Providers & { status: ProviderStatus } {

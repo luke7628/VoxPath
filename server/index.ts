@@ -31,7 +31,7 @@ if (process.env.NODE_ENV === 'production' && fs.existsSync(dist)) {
   app.setNotFoundHandler((req, reply) => (req.url.startsWith('/api') ? reply.status(404).send({ error: 'Not found' }) : reply.sendFile('index.html')));
 }
 
-const port = Number(process.env.PORT || 8787);
+const port = Number(process.env.API_PORT || 8787);
 // Bind to localhost only: personal data must not be exposed on the network.
 await app.listen({ port, host: '127.0.0.1' });
 console.log(`VoxPath API on http://localhost:${port}  (AI: ${providers.status.demo ? 'DEMO MODE' : providers.status.llm})`);

@@ -43,9 +43,12 @@ export function analyseWaveform(samples: Float32Array, sampleRate: number): Audi
   const sorted = Array.from(db).sort((a, b) => a - b);
   const floor = sorted[Math.floor(sorted.length * 0.1)];
   const loud = sorted[Math.floor(sorted.length * 0.95)];
-  // Nothing louder than the floor by a meaningful margin → no speech.
-  if (loud - floor < 10 || loud < -55) return empty;
-  const threshold = Math.max(floor + (loud - floor) * 0.35, -50);
+  if (loud < -55) return empty; // nothing audible
+  // Normal case: a quiet floor exists. If the whole clip is voiced (no quiet
+  // frames), the 10th percentile is speech itself, so fall back to a fixed
+  // margin below the loud level instead of reporting "no speech".
+  const threshold = loud - floor >= 10 ? Math.max(floor + (loud - floor) * 0.35, -50) : loud > -40 ? loud - 15 : NaN;
+  if (Number.isNaN(threshold)) return empty;
 
   const voiced = Array.from(db, (v) => v > threshold);
 

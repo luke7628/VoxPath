@@ -128,6 +128,7 @@ export async function buildApp({ repo, providers, providerStatus, logger = false
     const ex = repo.exercise(a.exerciseId)!;
     if (!ex.question) throw new HttpError(404, 'Question no longer exists');
     if (a.transcript!.text.trim() === '[no speech]') throw new HttpError(422, 'No speech was detected in this recording');
+    const prev = repo.previousAttempt(a);
     const analysis = await providers.feedback.analyse({
       task: ex.question,
       transcript: a.transcript!.text,
@@ -135,7 +136,8 @@ export async function buildApp({ repo, providers, providerStatus, logger = false
       textMetrics: a.textMetrics,
       audio,
       background: repo.backgroundForAI(),
-      previousFix: repo.previousFix(a),
+      previousFix: prev.fix,
+      previousTranscript: prev.transcript,
     });
     repo.saveAnalysis(id, analysis);
     return repo.attempt(id);

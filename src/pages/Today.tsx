@@ -41,7 +41,8 @@ export function TodayPage() {
 
   const { plan, stats, bank } = data;
   const done = plan.missions.filter((m) => m.done).length;
-  const next = plan.missions.find((m) => !m.done) ?? null;
+  // Skip the review mission as "next" when nothing is due.
+  const next = plan.missions.find((m) => !m.done && !(m.slot === 'review' && stats.dueExpressions === 0)) ?? null;
   const totalMin = plan.missions.reduce((a, m) => a + m.minutes, 0);
   const dateLabel = new Date(plan.date + 'T00:00:00').toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long' });
   const weekPct = Math.min(100, Math.round((stats.minutesThisWeek / Math.max(1, stats.weeklyTargetMinutes)) * 100));

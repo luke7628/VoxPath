@@ -25,21 +25,28 @@ export class GeminiClient {
     this.lastModel = model;
   }
 
+  /** A fallback that recently worked is tried first for a while, so busy periods don't cost a retry chain every call. */
+  private sticky: { model: string; until: number } | null = null;
+  requestTimeoutMs = 50_000;
+
   async generate(parts: Part[], opts: { json?: boolean; system?: string; temperature?: number } = {}): Promise<string> {
     let lastErr: unknown;
-    for (const m of [this.model, ...this.fallbacks.filter((f) => f && f !== this.model)]) {
-      for (let attempt = 0; attempt < 3; attempt++) {
+    const chain = [this.model, ...this.fallbacks.filter((f) => f && f !== this.model)];
+    if (this.sticky && this.sticky.until > Date.now()) chain.unshift(...chain.splice(chain.indexOf(this.sticky.model), 1));
+    for (const m of chain) {
+      for (let attempt = 0; attempt < 2; attempt++) {
         try {
           const text = await this.generateWith(m, parts, opts);
           this.lastModel = m;
+          this.sticky = m === this.model ? null : { model: m, until: Date.now() + 10 * 60_000 };
           return text;
         } catch (e: any) {
           lastErr = e;
-          if (e?.retryable === 'retry') {
-            await new Promise((r) => setTimeout(r, this.retryDelayMs * (attempt + 1)));
+          if (e?.retryable === 'retry' && attempt === 0) {
+            await new Promise((r) => setTimeout(r, this.retryDelayMs));
             continue;
           }
-          if (e?.retryable === 'next-model') break;
+          if (e?.retryable) break; // next model
           throw e;
         }
       }
@@ -56,16 +63,24 @@ export class GeminiClient {
       },
     };
     if (opts.system) body.systemInstruction = { parts: [{ text: opts.system }] };
-    const res = await this.fetchImpl(`${BASE}/${encodeURIComponent(model)}:generateContent`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-goog-api-key': this.apiKey },
-      body: JSON.stringify(body),
-    });
+    let res: Response;
+    try {
+      res = await this.fetchImpl(`${BASE}/${encodeURIComponent(model)}:generateContent`, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'x-goog-api-key': this.apiKey },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(this.requestTimeoutMs),
+      });
+    } catch (e: any) {
+      const err: any = new Error(`Gemini ${model}: ${e?.name === 'TimeoutError' ? 'timed out' : e?.message}`);
+      err.retryable = 'next-model';
+      throw err;
+    }
     if (!res.ok) {
       const t = await res.text();
       const err: any = new Error(`Gemini ${model} ${res.status}: ${t.slice(0, 300)}`);
-      // 503 busy / 429 rate limit / 500 → retry; 404 model unavailable → next model.
-      err.retryable = res.status === 503 || res.status === 429 || res.status === 500 ? 'retry' : res.status === 404 ? 'next-model' : null;
+      // 503 busy / 500 → retry once; 429 quota / 404 unavailable → next model.
+      err.retryable = res.status === 503 || res.status === 500 ? 'retry' : res.status === 429 || res.status === 404 ? 'next-model' : null;
       throw err;
     }
     const data: any = await res.json();
